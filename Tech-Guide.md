@@ -1,1 +1,2 @@
 # Tech Guide
+This game is to be made in Unity, optimised to work with WebGL and Mobile. While in the testing phase, working with a pc optimisation setup is fine, but the final product should be prepared for at least WebGL.
