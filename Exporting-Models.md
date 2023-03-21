@@ -1,0 +1,4 @@
+# File
+Models should be exported as FBXs alongside their textures. If the model has more than one material, it should be noted in the 3D tab of the discord server. Always ensure that you are only exporting the selection and not the whole scene. The exported FBX file should be put into the Google Drive assets folder, and announced on the Trashy Island Discord server so as to let people know that they can use the asset and implement it into the game. Applying textures in the software prior to exporting will also be useful, but not required as it will mean that nobody has to reassemble the materials every time they want to put the asset into Unity. 
+# Positioning
+Prior to exporting a model, the bottom of it should be aligned with the grid. The pivot should be set to the bottom of the model. The history should be deleted and the transforms frozen. This is for ease of use in Unity, as it will put the pivot at the bottom of the model.
