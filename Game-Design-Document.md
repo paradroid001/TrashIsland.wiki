@@ -265,7 +265,7 @@ S.P.A.R.C the robot companion is one of two main companion that the players will
 
 The players will meet S.P.A.R.C when they first wake and arrive on the island. They will introduce themselves and assist the player in getting accustom to the land. 
 
-
+## Paulie
 
 Paulie the parrot is one of the two main companions that the players will meet. Paulie will be the companion that represents the nature on the island. 
 
