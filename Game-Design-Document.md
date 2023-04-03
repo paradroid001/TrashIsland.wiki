@@ -257,7 +257,7 @@ These materials are:
 * Mechanical Parts (Shipping Container)
 * Machinery Parts (Shipping Container)
 
-# ## Companions
+# Companions
 
 ## S.P.A.R.C
 
