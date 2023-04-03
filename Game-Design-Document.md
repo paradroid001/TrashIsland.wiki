@@ -6,7 +6,7 @@ The core of the game is Recycling. Players are tasked to collect trash and sort 
 * Glass: Crusher, Washer, Smelter 
 * Carboard & Paper: Washer, Smelter, Rollers 
 * Organic: Compost
-## Processing Times (1 Unit):
+## Processing Times:
 * Plastic
     * Shredder: 5s
     * Washer: 5s
