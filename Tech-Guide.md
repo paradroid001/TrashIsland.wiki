@@ -27,8 +27,8 @@ Scripts should be titled accurately, in Pascal Case format. The title should des
 * doThing X
 * BreakObject O
 ## Coding Syntax
-Proper indenting is important for any code that is made for others to read. For example:</br>
-if(x < y)</br>
-{</br>
-(tab) x++;</br>
+Proper indenting is important for any code that is made for others to read. For example:<br/>
+if(x < y)<br/>
+{<br/>
+(tab) x++;<br/>
 }
