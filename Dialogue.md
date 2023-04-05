@@ -27,4 +27,70 @@ Dialogue OBJ is the dialogue asset that is the start of the conversation that th
 ***
 
 ### Dialogue Response
-The second variable on the object. This is a separate component on the object that will create events on the responses. 
+The second variable on the object. This is a separate component on the object that will create events on the responses. If the dialogue does not have any responses that will cause an event, then this variable can be left empty. 
+
+***
+
+### Dialogue UI
+This variable is a component on the UI. It links the object to the UI. 
+
+***
+
+### Char Sprite, Char Name, Has E
+These variables are remnants of past projects this would work on. 
+
+***
+
+## Dialogue Response Events
+If a dialogue has events that will happen based on them, then add the Dialogue Response Events script. This script can be added multiple times to line up with multiple dialogue assets.
+### Dialogue OBJ
+The dialogue asset to which the script refers. It will read the amount of responses that this has assigned to it. 
+
+***
+
+### Events Array
+The events array will automatically update to the amount of responses to the dialogue obj. The OnPickedResponse is a list of all the different events that will be caused. 
+
+***
+
+## Dialogue UI
+This script goes on the UI of the scene. It manages the UI section of the UI.
+### Dialogue Box
+This is the overarching GameObject for the Dialogue box. 
+
+***
+
+### Text Label
+This is the text element of the UI where the dialogue will be displayed. 
+
+***
+
+### Char Sprite
+This is the Image in the UI that the Character's sprite will display in. 
+
+***
+
+### Char Name
+This is the text element of the UI where the character's name will be displayed. 
+
+***
+
+## Type Writer Effect
+This script goes on the UI, and determines the speed at which the text will be typed. 
+
+***
+
+## Response Handler
+This is used to display responses to dialogue.
+### Response Box
+This is the GameObject that is above the responses. 
+
+***
+
+### Response Button Template
+This is a prefab of a template that creates two different options. 
+
+***
+
+### Response Container
+This is the spot from which the responses will originate. 
