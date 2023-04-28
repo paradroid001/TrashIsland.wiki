@@ -1,0 +1,16 @@
+# Exporting The Rig
+## Step 1
+Make sure that there are absolutely **0** frames of animation on the rig. Export All from Maya. Ensure that Animation, and all constraints are ticked in the FBX export settings. Ensure that Bake animation is unticked in the FBX export settings. If this is not on, then the bones will not be able to move the skin. 
+## Step 2
+After exporting all, import your new fbx into a new scene. Move the very first bone in the hierarchy (NOT THE GROUP) to be the top of the outliner, ensuring that all of the other bones have come with it. Ensure that all elements in your scene are necessary(delete anything unnecessary).
+## Step 3
+Export All from this new scene again. Export over your previous file. The rig should be ready to export to Unity.
+# Exporting Animations
+## Step 1
+Set your timeline to match up with the length of the animation so that you will not have extra frames.
+## Step 2
+Type in the MEL bar at the bottom of Maya "SelectAllJoints" and press enter. This will select every single bone in the scene. Go to edit>keys>bake simulation. DO NOT SAVE YOUR SCENE AFTER BAKING. This should bake a keyframe to every bone selected at every frame in the timeline. Go through your timeline and make sure that nothing is broken when doing this.
+## Step 3
+Ensure that all of the bone names align with the bone names in your rig (this can be a problem when it comes to references). Select all of your bones (only your bones), and Export Selection. Name your new export YourRig'sName "@" YourAnimation'sName eg: PlayerRig@Idle. Ensure that animation is ticked and that bake animation is not ticked. 
+## Step 4
+Import your new export into a new scene in Maya. Reset your timeline to only include your baked animation. Ensure that the top-most bone is the top-most thing in the outliner. Delete Anything unnecessary from this file. Export All, ensuring that animation is ticked. Export over your previous export. 
