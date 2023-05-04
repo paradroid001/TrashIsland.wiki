@@ -56,6 +56,8 @@ Recyclable Trash:
     * Bottles
     * Jars
 * Organic (TBA)
+    * Weeds (introduced plant that smother food plants)
+    * Gardening scraps
 
 In each trash item there will be three different variations, Red, Green, Blue. Trash coloured in Red won’t be recyclable whilst Green & Blue coloured trash can be recycled. 
 
@@ -179,7 +181,10 @@ Decorations are buildings that can populate and personalise the world in the pla
 
 What is included to be decoration:
 
-* TBD
+* Sapling barriers
+* Bird Bath
+* Decorative shelter (provides shade, encourages plants that prefer shady areas
+* Random Sculpture 
 
 ## Restoration
 
@@ -267,15 +272,32 @@ The players will meet S.P.A.R.C when they first wake and arrive on the island. T
 
 ## Paulie
 
-Paulie the parrot is one of the two main companions that the players will meet. Paulie will be the companion that represents the nature on the island. 
+Paulie the parrot is one of the two main companions that the players will meet. Paulie will be the companion that represents the nature on the island and will give the player feedback on the wildlife's approval ratings, as well as give suggestions on how to improve their standing among the animal inhabitants. This can be done through: decorative items that house, feed or water animals; remove weeds taking over food plants; restoring soil health; remove trash covering food plants, etc.
 
-Paulie will be introduced when the players has finished restoring the shack from rubble. They will notify the players on how they are able to fluently take to the players due to the previous inhabitants. 
+Paulie introduces the player to the warehouse which contains S.P.A.R.C and machine parts. S.P.A.R.C will provide the tech to allow the player to communicate with Paulie. Paulie will also alert players to dangers such as smog.
 
-Paulie’s main function is to educate the players on the natural side of the game, systems like the soil health will be taught through Paulie.  will warn players about smog. 
+## BinBots 
 
-## Robo-bins 
+Three bins that appear identical but each represent the yellow, red and green bins. Each bin will accept certain items
+
+* **Red Bin:** will accept everything regardless of if recyclable or reusable. 
+
+* **Yellow Bin:** will accept specific items that can be recycled at the player's current abilities. Upgrades to the bin will allow it to take on items that previously could not be recycled. Will reject all items that cannot be recycled.
+
+* **Green Bin:** will accept organic plant material for compositing. 
+
+Only one BinBot can be activated to follow the player. 
+The BinBot also has expressions which communicate it's status. 
+
+![](https://photos.smugmug.com/photos/i-xf7dQ5D/0/f79416f1/XL/i-xf7dQ5D-XL.png)
+
+
+Full BinBots will not accept new items until a drone is summoned to empty it. 
+BinBots's have a set capacity, and will not take on more until emptied; BinBot capacity can be increased with upgrades.
 
 ## Drones
 
-will be coloured coded to work of the coloured bins.
+Heli-Drones are used to empty their corresponding bin and deposit the items at a designated drop off.
+
+Will be coloured coded to work of the coloured bins.
 
