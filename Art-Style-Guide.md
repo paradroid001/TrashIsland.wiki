@@ -92,24 +92,40 @@ Please note - the crank for each model should be at the same height level to ens
 ![](https://photos.smugmug.com/photos/i-PVg3CNM/0/2e34560a/X2/i-PVg3CNM-X2.png)
 
 # Tools
+
 # Grabber
+
 # Backpack
+
 # Decor
+
 # Plants
+
 # UI
+
 ## HUD
+
 ## Pause Menu
+
 ## Crafting Menu
 
 # Technical
 ## Tri Count
+
 To run easily on mobiles and low spec consoles we need to keep poly count low!
+
 Character Models - 1500-2000 tris
+
 Recurring Models - 500 tris
+
 ## Materials
+
 ## 3 Materials maximum
+
 ## Textures
+
 ## Animations
+
 # Tutorials
 
 https://youtu.be/EIxwWGj28_s 
