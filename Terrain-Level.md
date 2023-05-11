@@ -13,7 +13,7 @@ Notes:
 * Healthy shrubs, trees and flowers are located within the greener areas, healthy shrubs can be positioned on the edges of the trash-taint area
 
 ### Height Map
-![](https://cdn.discordapp.com/attachments/1075940207083409439/1090916806572654612/Map_heightVariation.png)
+![](https://cdn.discordapp.com/attachments/1075940421118738472/1106162444361027655/Map_heightVariation_revised.png)
 * White - highest points on the map. 
 * note: in the middle of the starting area is an area with many small hills (to reduce the appearance of a flat terrain). 
 
