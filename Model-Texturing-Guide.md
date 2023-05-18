@@ -32,7 +32,15 @@ _(We need it at this resolution so we have enough pixels to accurately mask out 
 
 ![SP_NewFile](https://user-images.githubusercontent.com/98629617/234791037-3cf9fb74-2c4f-4e2b-8af5-aad34e3e9820.png)
 
+## Texturing in Substance Painter
+
+Use the Polygon Fill Tool to fill in the base colours
+
+![PolygonFillTool](https://github.com/paradroid001/TrashIsland/assets/98629617/2c525a3f-2481-42be-aed3-47dd27e50978)
+
+
 ## Generate Ambient Occlusion Map
+
 ![SP_AO](https://user-images.githubusercontent.com/98629617/234794927-4febc76d-61b7-4a6f-81cf-d12f4f6fee70.PNG)
 * Create a Fill Layer
 * Add a Black Mask to it
@@ -43,9 +51,11 @@ _(We need it at this resolution so we have enough pixels to accurately mask out 
 * Bake
 
 ## Exporting Textures from Substance
-Duplicate the URP(Spec) Export Template, remove everything except for the Albedo
-Make an Ambient Occlusion output map (how to do that: https://www.youtube.com/watch?v=yQTnYLNt6R4&ab_channel=Oblee)
-Export the 2 Maps
+Duplicate the "Unity Universal Render Pipeline Specular & Metallic" Export Template, remove everything except for the Albedo Transparency and export. You should end up with a basic diffuse map ready to go into Unity and be applied to a material!
+![DiffuseOnlyExport](https://github.com/paradroid001/TrashIsland/assets/98629617/432bc26f-bf6a-48eb-bc11-2f354984c12c)
+
+(Not Necessary)Make an Ambient Occlusion output map (how to do that: https://www.youtube.com/watch?v=yQTnYLNt6R4&ab_channel=Oblee)
+Export the textures
 ![SP_Export](https://user-images.githubusercontent.com/98629617/234802535-c70eb5fc-8a0f-47b7-81d8-4ceecda834e7.PNG)
 
 
