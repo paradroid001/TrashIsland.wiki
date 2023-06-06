@@ -7,7 +7,7 @@ After exporting all, import your new fbx into a new scene. Move the very first b
 Export All from this new scene again. Export over your previous file. The rig should be ready to export to Unity.
 # Exporting Animations
 ## Step 1
-Set your timeline to match up with the length of the animation so that you will not have extra frames.
+Set your timeline to match up with the length of the animation so that you will not have extra frames. Go to Windows>General Editors>Namespace editor. Delete the rig's reference namespace (e.g: CRE301_Character_rig_V2.3.7) and merge to root.
 ## Step 2
 Type in the MEL bar at the bottom of Maya "SelectAllJoints" and press enter. This will select every single bone in the scene. Go to edit>keys>bake simulation. DO NOT SAVE YOUR SCENE AFTER BAKING. This should bake a keyframe to every bone selected at every frame in the timeline. Go through your timeline and make sure that nothing is broken when doing this.
 ## Step 3
