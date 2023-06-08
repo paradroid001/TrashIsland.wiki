@@ -9,8 +9,8 @@ Export All from this new scene again. Export over your previous file. The rig sh
 ## Step 1
 Set your timeline to match up with the length of the animation so that you will not have extra frames. Go to Windows>General Editors>Namespace editor. Delete the rig's reference namespace (e.g: CRE301_Character_rig_V2.3.7) and merge to root.
 ## Step 2
-Type in the MEL bar at the bottom of Maya "SelectAllJoints" and press enter. This will select every single bone in the scene. Go to edit>keys>bake simulation. DO NOT SAVE YOUR SCENE AFTER BAKING. This should bake a keyframe to every bone selected at every frame in the timeline. Go through your timeline and make sure that nothing is broken when doing this.
+Type in the MEL bar at the bottom of Maya "SelectAllJoints" and press enter. This will select every single joint in the scene. Go to edit>keys>bake simulation. <B>DO NOT SAVE YOUR SCENE AFTER BAKING. YOU WILL NOT BE ABLE TO CONTROL THE RIG ANYMORE.</B> This should bake a keyframe to every bone selected at every frame in the timeline. Go through your timeline and make sure that nothing is broken when doing this.
 ## Step 3
-Ensure that all of the bone names align with the bone names in your rig (this can be a problem when it comes to references). Select all of your bones (only your bones), and Export Selection. Name your new export YourRig'sName "@" YourAnimation'sName eg: PlayerRig@Idle. Ensure that animation is ticked and that bake animation is not ticked. 
+Ensure that all of the joint names align with the joint names in your rig (this can be a problem when it comes to references). Select all of your joints (only your joints), and Export Selection. Name your new export YourRig'sName "@" YourAnimation'sName eg: PlayerRig@Idle. Ensure that animation is ticked and that bake animation is not ticked. 
 ## Step 4
 Import your new export into a new scene in Maya. Reset your timeline to only include your baked animation. Ensure that the top-most bone is the top-most thing in the outliner. Delete Anything unnecessary from this file. Export All, ensuring that animation is ticked. Export over your previous export. 
