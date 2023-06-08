@@ -3,7 +3,7 @@
 There is a scene specifically set up for modelling and arranging of terrain and game elements:
 ```Assets/prod/DemoScene_Milestone_1```
 
-In this scene is the terrain prefab - '''TrashIslandTerrain'''
+In this scene is the terrain prefab - ```TrashIslandTerrain```
 
 All edits done to this terrain (raise/lower, painting textures, trees, and 'detail' (foliage) will 'stick' to the same prefab as used in other scenes - they change as you edit, you don't need to 'apply changes' (you can't!).
 
