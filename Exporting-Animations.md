@@ -13,4 +13,7 @@ Type in the MEL bar at the bottom of Maya "SelectAllJoints" and press enter. Thi
 ## Step 3
 Ensure that all of the joint names align with the joint names in your rig (this can be a problem when it comes to references). Select all of your joints (only your joints), and Export Selection. Name your new export YourRig'sName "@" YourAnimation'sName eg: PlayerRig@Idle. Ensure that animation is ticked and that bake animation is not ticked. 
 ## Step 4
-Import your new export into a new scene in Maya. Reset your timeline to only include your baked animation. Ensure that the top-most bone is the top-most thing in the outliner. Delete Anything unnecessary from this file. Export All, ensuring that animation is ticked. Export over your previous export. 
+Import your new export into a new scene in Maya. Reset your timeline to only include your baked animation. Ensure that the top-most joint is the top-most thing in the outliner. Delete Anything unnecessary from this file. Export All, ensuring that animation is ticked. Export over your previous export. 
+
+## Reference
+These export standards are based on the second method displayed in this video [Exporting Video](https://www.youtube.com/watch?v=4WsqAlMDpTQ)
