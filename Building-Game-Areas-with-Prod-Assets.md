@@ -31,7 +31,7 @@ All prefabs for placement in scenes are either
 
 So each individual prefab (e.g. a piece of trash, or a building) is based on one of these prefab types. The parent object carries this information (the object name, its description, what UI sprite to use, etc) along with other behaviours. The actual model is nested as a child object. If you want to replace the model, you just replace the child model object (under the Model gameobject). Any physical colliders should be set up on the model object, not the root (parent) - however trigger colliders may get set up here for interactions. Note that the hidden Capsule object must stay (it is part of the parent object). Also note that the 'renderer' field of the parent object needs to be set to the renderer of the model object: this is so that the model gets highlighted on selection (when touched).
 
-Testing the Scene
+# Testing the Scene
 
 The demo scene has no UI, scene transitions, or anything: it is bare bones. But it does allow the player to run around. This is hooked up via mobile controls: that is, "touches", not "mouse clicks". For that to work, you _must be in simulator mode_ when testing.
 
