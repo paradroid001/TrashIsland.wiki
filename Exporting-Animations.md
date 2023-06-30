@@ -12,6 +12,9 @@ Set your timeline to match up with the length of the animation so that you will 
 Type in the MEL bar at the bottom of Maya "SelectAllJoints" and press enter. This will select every single joint in the scene. Go to edit>keys>bake simulation. <B>DO NOT SAVE YOUR SCENE AFTER BAKING. YOU WILL NOT BE ABLE TO CONTROL THE RIG ANYMORE.</B> This should bake a keyframe to every bone selected at every frame in the timeline. Go through your timeline and make sure that nothing is broken when doing this.
 ## Step 3
 Ensure that all of the joint names align with the joint names in your rig (this can be a problem when it comes to references). Select all of your joints (only your joints e.g. "SelectAllJoints"), and Export Selection. Name your new export YourRig'sName "@" YourAnimation'sName eg: PlayerRig@Idle as an FBX file. Ensure that animation is ticked and that bake animation is not ticked. 
+
+Note this error message will appear, disregard it.
+![](https://cdn.discordapp.com/attachments/1014117577351495750/1124274056355655710/image.png)
 ## Step 4
 Import your new export into a new scene in Maya. Reset your timeline to only include your baked animation. Ensure that the top-most joint is the top-most thing in the outliner. Delete Anything unnecessary from this file. Export All as FBX file, ensuring that animation is ticked (ensure that lights and camera are unticked). Export over your previous export. 
 ## Importing to Unity
