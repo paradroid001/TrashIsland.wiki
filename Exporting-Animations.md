@@ -11,9 +11,9 @@ Set your timeline to match up with the length of the animation so that you will 
 ## Step 2
 Type in the MEL bar at the bottom of Maya "SelectAllJoints" and press enter. This will select every single joint in the scene. Go to edit>keys>bake simulation. <B>DO NOT SAVE YOUR SCENE AFTER BAKING. YOU WILL NOT BE ABLE TO CONTROL THE RIG ANYMORE.</B> This should bake a keyframe to every bone selected at every frame in the timeline. Go through your timeline and make sure that nothing is broken when doing this.
 ## Step 3
-Ensure that all of the joint names align with the joint names in your rig (this can be a problem when it comes to references). Select all of your joints (only your joints), and Export Selection. Name your new export YourRig'sName "@" YourAnimation'sName eg: PlayerRig@Idle. Ensure that animation is ticked and that bake animation is not ticked. 
+Ensure that all of the joint names align with the joint names in your rig (this can be a problem when it comes to references). Select all of your joints (only your joints e.g. "SelectAllJoints"), and Export Selection. Name your new export YourRig'sName "@" YourAnimation'sName eg: PlayerRig@Idle. Ensure that animation is ticked and that bake animation is not ticked. 
 ## Step 4
-Import your new export into a new scene in Maya. Reset your timeline to only include your baked animation. Ensure that the top-most joint is the top-most thing in the outliner. Delete Anything unnecessary from this file. Export All, ensuring that animation is ticked. Export over your previous export. 
+Import your new export into a new scene in Maya. Reset your timeline to only include your baked animation. Ensure that the top-most joint is the top-most thing in the outliner. Delete Anything unnecessary from this file. Export All, ensuring that animation is ticked (ensure that lights and camera are unticked). Export over your previous export. 
 ## Importing to Unity
 This is for if the rig is a humanoid rig.<br/>
 Bring your newly exported rig into Unity, go to the Rig section, and set it to humanoid. Then set Copy from other Humanoid. Bring in the rig's avatar for it and your animation should be ready to play on the rig.
