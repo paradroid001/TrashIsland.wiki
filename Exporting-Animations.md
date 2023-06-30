@@ -16,7 +16,7 @@ Ensure that all of the joint names align with the joint names in your rig (this 
 Note this error message will appear, disregard it.
 ![](https://cdn.discordapp.com/attachments/1014117577351495750/1124274056355655710/image.png)
 ## Step 4
-Import your new export into a new scene in Maya. Reset your timeline to only include your baked animation. Ensure that the top-most joint is the top-most thing in the outliner. Delete Anything unnecessary from this file. Export All as FBX file, ensuring that animation is ticked (ensure that lights and camera are unticked). Export over your previous export. 
+Import your new export into a new scene in Maya. Reset your timeline to only include your baked animation. Ensure that the top-most joint is the top-most thing in the outliner by taking it out of the Group (e.g. Root_Jnt as indicated by the purple joint icons). Delete Anything unnecessary from this file. Export All as FBX file, ensuring that animation is ticked (ensure that lights and camera are unticked). Export over your previous export. 
 ## Importing to Unity
 This is for if the rig is a humanoid rig.<br/>
 Bring your newly exported rig into Unity, go to the Rig section, and set it to humanoid. Then set Copy from other Humanoid. Bring in the rig's avatar for it and your animation should be ready to play on the rig.
