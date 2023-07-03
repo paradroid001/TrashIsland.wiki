@@ -1,6 +1,6 @@
 # Dialogue
 ## YarnSpinner
-YarnSpinner is an extension for Unity made by the people that made Night in the Woods. It is a dynamic dialogue system that lets you create branching dialogue. You can find the documentation of how to write YarnSpinner [here](https://docs.yarnspinner.dev/).
+YarnSpinner is an extension for Unity made by the people that made Night in the Woods. It is a dynamic dialogue system that lets you create branching dialogue. You can find the documentation of how to write YarnSpinner [here](https://docs.yarnspinner.dev/). We also have a prototyper available to us and the instructions can be found [here](https://github.com/paradroid001/GAD375Prototyper/wiki).
 ## Dialogue Methods
 This section is to discuss how to set up dialogue that are for different methods.
 ### Collision/Trigger Dialogue
