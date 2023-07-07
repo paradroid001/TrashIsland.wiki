@@ -10,7 +10,9 @@
 # Maya UV Export
 * Save UV Snapshot at **2048px**
 
-_(We need it at this resolution so we have enough pixels to accurately mask out shapes)_
+# Colour Palette
+Use as a reference/guide
+![Rubbish_Palette](https://github.com/paradroid001/TrashIsland/assets/98629617/b8765303-bda4-450e-8bae-3809b6ef88c9)
 
 # Texture Painting
 * Open in your preferred painting software (Photoshop, CSP, etc.)
@@ -26,11 +28,11 @@ _(We need it at this resolution so we have enough pixels to accurately mask out 
 
 **Template:** PBR Metallic Alpha-Blend
 
-**Resolution:** 512
+**Resolution:** 2048px (we'll shrink this to 512px for the game assets)
 
 **Normal Orientation:** OpenGL
 
-![SP_NewFile](https://user-images.githubusercontent.com/98629617/234791037-3cf9fb74-2c4f-4e2b-8af5-aad34e3e9820.png)
+![image](https://github.com/paradroid001/TrashIsland/assets/98629617/d17632fc-6e73-486e-ab7b-db6f2c00a1a2)
 
 ## Texturing in Substance Painter
 
@@ -38,17 +40,9 @@ Use the Polygon Fill Tool to fill in the base colours
 
 ![PolygonFillTool](https://github.com/paradroid001/TrashIsland/assets/98629617/2c525a3f-2481-42be-aed3-47dd27e50978)
 
+Turn pen pressure OFF and paint details, paying attention to make the edges distinct. You want the shapes to be recognisable in their Base Colour form.
+![image](https://github.com/paradroid001/TrashIsland/assets/98629617/9f658587-faee-4f05-a75d-e5f0dda07d63)
 
-## Generate Ambient Occlusion Map
-
-![SP_AO](https://user-images.githubusercontent.com/98629617/234794927-4febc76d-61b7-4a6f-81cf-d12f4f6fee70.PNG)
-* Create a Fill Layer
-* Add a Black Mask to it
-* Add a Generator to it
-* Set the Generator to Ambient Occlusion
-* Go to the Baking Menu
-* Select Ambient Occlusion only
-* Bake
 
 ## Exporting Textures from Substance
 Duplicate the "Unity Universal Render Pipeline Specular & Metallic" Export Template, remove everything except for the Albedo Transparency and export. You should end up with a basic diffuse map ready to go into Unity and be applied to a material!
@@ -71,6 +65,26 @@ Set compression to None
 
 ![image](https://user-images.githubusercontent.com/98629617/234803861-772c00b1-fbe5-43ce-be12-9aceb05e7b6c.png)
 
+# Making a Texture Atlas
+For small misc items it can be more efficient to have them share a texture rather than have individual textures for all of them.
+
+1. For the trash models which are all located in the same Maya scene, I lined up their UVs along the UV grid, making sure they were all within the bounds of each square and were not overlapping.
+
+![image](https://github.com/paradroid001/TrashIsland/assets/98629617/0dddbeb2-d0ab-4ad2-881d-21c534dd7549)
+
+2. I then shrunk them down into the same UV space.
+
+![image](https://github.com/paradroid001/TrashIsland/assets/98629617/b95b49ec-e90e-43f2-9bb9-f34692218b3a)
+
+3. I exported all the models as a single FBX and opened it in Substance Painter with 4k resolution.
+
+4. I then textured them using the techniques above and exported the diffuse map.
+
+![ALL TRASH_lambert1_AlbedoTransparency](https://github.com/paradroid001/TrashIsland/assets/98629617/811347ff-b9b4-4cf9-a1ab-ac593e0c53fd)
+
+5. In Unity I made a material with the texture on it, selected all the trash models and applied that material to it.
+
+It just works :) 
 
 
 
