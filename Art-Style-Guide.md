@@ -1,6 +1,5 @@
-Welcome to the Art Style Guide for [codename] Trashy Island!
+Welcome to the Art Style Guide for Eco Isles!
 
-This will be continually updated as the project details are solidified. There is still some experimentation required.
 # Resources
 
 ⭐Pinterest Board
@@ -16,6 +15,15 @@ We need to strike a balance between hard truths of reality and marketability whi
 * Stylised
 * Low-poly
 
+# Art Style Overview
+## Colour Palette 
+(rough guide, you're not limited to only these colours!)
+![Colour_Palette](https://github.com/paradroid001/TrashIsland/assets/98629617/78746680-e343-47c3-8943-b8302791e6ac)
+## Line Art
+Line art should be with a standard hard round brush and colours should be a dark and vibrant version of the local/fill colour to keep it vibrant. This goes for 3D Texturing as well.
+![Lineart Guide](https://github.com/paradroid001/TrashIsland/assets/98629617/461ddccd-8b53-4921-bf8a-9e6ed5ed9536)
+
+
 # Environment
 ## The Island
 
@@ -28,6 +36,9 @@ Clean
 # Characters
 
 The player has chibi proportions and should look cute but not so cute it’s childish or “uncool”. They will wear a mixture of rags, and recycled materials from clothes and objects they find. To offset the ugliness, we’ll use bright colours and a post-apocalyptic aesthetic. 
+
+![PlayerTurnaround_Colour](https://github.com/paradroid001/TrashIsland/assets/98629617/d0e431cc-0aab-4ab1-aca9-a9dfea77b385)
+
 # Followers
 _Last Update: 02 May 2023_
 
@@ -91,23 +102,6 @@ Please note - the crank for each model should be at the same height level to ens
 
 ![](https://photos.smugmug.com/photos/i-PVg3CNM/0/2e34560a/X2/i-PVg3CNM-X2.png)
 
-# Tools
-
-# Grabber
-
-# Backpack
-
-# Decor
-
-# Plants
-
-# UI
-
-## HUD
-
-## Pause Menu
-
-## Crafting Menu
 
 # Technical
 ## Tri Count
