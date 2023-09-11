@@ -1,2 +1,3 @@
-Welcome to the TrashIsland wiki!
-![Trashy Logo Colours](https://user-images.githubusercontent.com/98629617/225816391-5bdf411f-1bba-48ed-a31a-2ec50499c352.png)
+Welcome to the Eco Isles wiki!
+
+![EcoIsles_Logo](https://github.com/paradroid001/TrashIsland/assets/98629617/bf3ba7a0-5409-4663-a074-8dc06c5ac77f)
