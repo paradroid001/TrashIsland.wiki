@@ -15,6 +15,7 @@ _(do not call it this in front of Julien please)_
 
 **1st set Devs**
 (2023 Semester 1)
+
 _note: everyone pretty much stuck fingers into everything. Except for code, that was Patrick and Brad_
 
 * Steven Aldrin - Producer
@@ -25,4 +26,3 @@ _note: everyone pretty much stuck fingers into everything. Except for code, that
 * Kris Huelin - environment artist, Paulie and BinBot brain-parent
 
 
-note: everyone pretty much stuck fingers into everything. Except for code, that was Patrick and Brad
