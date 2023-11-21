@@ -5,6 +5,8 @@ Welcome to the Eco Isles wiki!
 Development name : Trashy Island
 _(do not call it this in front of Julien please)_
 
+--
+
 **Gen 2 Devs**
 (2023 Semester 2)
 * Hugo Davis - Producer
@@ -12,6 +14,7 @@ _(do not call it this in front of Julien please)_
 * Benjamin Michau (?)
 * Zacharia Winter
 
+--
 
 **1st set Devs**
 (2023 Semester 1)
