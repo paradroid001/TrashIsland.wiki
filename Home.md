@@ -27,5 +27,6 @@ _note: everyone pretty much stuck fingers into everything. Except for code, that
 * Kelly Trang - lead 3D modeler
 * Dominic Dijkstra - machine artist, S.P.A.R.C's brain-parent, lead rigger
 * Kris Huelin - environment artist, Paulie and BinBot brain-parent
+* John "birdsinneon" - sound artist
 
 
