@@ -9,7 +9,7 @@ _(do not call it this in front of Julien please)_
 
 **Gen 2 Devs**
 (2023 Semester 2)
-* Hugo Davis - Producer
+* Hugo Davies - Producer
 * Flynn Sime
 * Benjamin Michau (?)
 * Zacharia Winter
