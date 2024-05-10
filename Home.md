@@ -7,6 +7,16 @@ _(do not call it this in front of Julien please)_
 
 --
 
+**Gen 3 Devs**
+(2024 Semester 1)
+* Isaiah Zimmermann - Producer
+* Hahnul Kim - Design Lead
+* Chloe James - Art Lead & Generalist
+* Luke Holdsworth - Tech Lead & Test Lead/Generalist
+* John "birdsinneon" Waterfield - Sound Lead
+
+--
+
 **Gen 2 Devs**
 (2023 Semester 2)
 * Hugo Davies - Producer
